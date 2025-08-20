@@ -1,0 +1,13 @@
+.wrapper {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.wrapperButton {
+    display: flex;
+    justify-content: space-between;
+    margin-left: auto;
+    width: 60px;
+}

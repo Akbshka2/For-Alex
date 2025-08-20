@@ -1,0 +1,22 @@
+*{
+    box-sizing:border-box
+}
+.flex {
+    display: flex;
+    justify-content: space-between;
+}
+.string{
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(123, 123, 240);
+
+}
+.margin{
+    margin-right: 0 auto;
+    accent-color: red;
+}
+
+
+

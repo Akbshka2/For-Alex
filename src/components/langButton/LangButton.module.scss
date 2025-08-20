@@ -1,0 +1,16 @@
+.langButton {
+    width: 30px;
+    
+    display: flex;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-left: auto;
+    width: 60px;
+}
+.active {
+    background-color: rgb(16, 0, 0);
+    color: white;
+}
